@@ -1,0 +1,40 @@
+# === Android Studio 기본 ===
+*.iml
+.gradle/
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild/
+.cxx/
+.idea/deploymentTargetSelector.xml
+/.idea/inspectionProfiles/Project_Default.xml
+
+# === 빌드 및 로그 파일 ===
+*.log
+*.apk
+output-metadata.json
+
+# === IntelliJ/Android Studio 추가 파일 ===
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+
+# === 키스토어 및 보안 파일 ===
+*.jks
+*.keystore
+key.properties
+app/keystore.properties
+/keystore.properties
+
+# === Android Profiling ===
+*.hprof
+
+# === 환경 변수 및 설정 ===
+.env
