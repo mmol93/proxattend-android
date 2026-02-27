@@ -21,4 +21,6 @@ dependencyResolutionManagement {
 
 rootProject.name = "Proxattend"
 include(":app")
- 
+include(":core")
+include(":feature-ble")
+include(":feature-location")
